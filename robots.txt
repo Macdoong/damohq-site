@@ -1,0 +1,28 @@
+# damohq.com SEO + GEO robots.txt (2026)
+User-agent: *
+Allow: /
+
+# 주요 검색엔진 크롤러
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI 검색·인용 크롤러 (허용)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://damohq.com/sitemap.xml
