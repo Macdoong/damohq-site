@@ -55,3 +55,5 @@ html{scroll-padding-top:110px}.disclosure,.notice{border-color:#b45309}
 .meta,.price-note{color:#3f3d38;font-weight:650}.checklist{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px 24px}
 .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:200}.skip:focus{left:12px;top:12px}
 @media(min-width:821px) and (max-width:1024px){.card-grid{grid-template-columns:repeat(2,1fr)}}
+/* v12 card images: exact 16:9, no crop */
+.card img,.related-card img,.hero-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
