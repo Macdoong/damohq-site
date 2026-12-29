@@ -166,3 +166,11 @@ th{color:#eaffb0}
  .btn{width:auto}.btn-small{width:100%}
  article h1{font-size:34px}
 }
+
+/* v7 light readability: dark premium was design choice, but long guides need light bg */
+:root{--bg:#f7f8fa;--bg2:#fff;--panel:#fff;--panel2:#fff;--ink:#111827;--muted:#374151;--faint:#4b5563;--line:#d1d5db;--lime:#65a30d;--cyan:#0369a1;--violet:#6d28d9;--shadow:0 18px 45px rgba(15,23,42,.12)}
+body{background:var(--bg);color:var(--ink)}body::before,body::after,.glow{display:none}
+.site-header{background:rgba(255,255,255,.92)} .card,.toc,.table-wrap,.checklist{background:#fff}
+article p,article li,td{color:#1f2937}.meta,.breadcrumb{color:#4b5563}th{background:#ecfccb;color:#365314}
+.card img,.hero-img{background:#fff}.disclosure{background:#fffbeb;color:#92400e;border-color:#f59e0b}
+.btn{background:#65a30d;color:#fff!important}.badge{color:#365314;background:#ecfccb}
