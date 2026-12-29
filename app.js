@@ -6,13 +6,13 @@
     bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';
   },{passive:true});
 
-  var io=new IntersectionObserver(function(es){
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
     es.forEach(function(e,i){
       if(e.isIntersecting){e.target.style.transitionDelay=((i%3)*110)+'ms';e.target.classList.add('in');io.unobserve(e.target);}
     });
-  },{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+  },{threshold:0,rootMargin:'0px 0px 80px 0px'}):null;
   document.querySelectorAll('.card,article h2,.table-wrap,.checklist,.hero h1,.hero p,.trust').forEach(function(el){
-    el.classList.add('reveal');io.observe(el);
+    if(io){el.classList.add('reveal');io.observe(el);setTimeout(function(){el.classList.add('in')},1600);}
   });
 
   document.querySelectorAll('.card').forEach(function(c,i){
