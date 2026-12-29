@@ -1,3 +1,5 @@
+document.documentElement.classList.add('js');
+const __reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // damohq v5 motion: progress bar, scroll reveal, card spotlight + subtle tilt, cursor glow
 (function(){
   var bar=document.createElement('div');bar.className='progress';document.body.appendChild(bar);
@@ -20,14 +22,14 @@
     c.addEventListener('pointermove',function(ev){
       var r=c.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;
       c.style.setProperty('--mx',(x*100)+'%');c.style.setProperty('--my',(y*100)+'%');
-      if(matchMedia('(hover:hover)').matches){
+      if(!__reduced && matchMedia('(hover:hover)').matches){
         c.style.transform='perspective(900px) rotateX('+((0.5-y)*4)+'deg) rotateY('+((x-0.5)*5)+'deg) translateY(-6px)';
       }
     });
     c.addEventListener('pointerleave',function(){c.style.transform='';});
   });
 
-  if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+  if(!__reduced && matchMedia('(hover:hover) and (pointer:fine)').matches){
     var glow=document.createElement('div');glow.className='glow';document.body.appendChild(glow);
     var tx=innerWidth/2,ty=innerHeight/3,cx=tx,cy=ty;
     addEventListener('pointermove',function(ev){tx=ev.clientX;ty=ev.clientY;},{passive:true});
