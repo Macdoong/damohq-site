@@ -10,6 +10,7 @@
 
 ## 주요 비교 가이드
 
+- [2027 원룸·1인가구 30만 원 이하 무선청소기 비교](https://damohq.com/posts/budget-cordless-vacuum-under-300k-2027.html): 아이닉 i50 아이타워·디베아 ALLNEW22000+·쿠쿠 CVC-G820NWM·샤오미 G20 Lite의 흡입력(AW/Pa)·무게·사용시간·A/S 조건 비교(2026-12-31)
 - [2027 집 청소 가전 선택 가이드(허브)](https://damohq.com/posts/home-cleaning-appliances-hub-2027.html): 로봇·무선·물걸레/스팀·침구청소기 4대 축의 공식 스펙 비교와 주거 환경별 조합 기준, 기존 로봇청소기 세부 글 3편 연결.
 - [2026 삼성 비스포크 AI 스팀 울트라 vs 플러스 비교](https://damohq.com/posts/samsung-bespoke-ai-steam-ultra-vs-plus-2026.html): VR90F01(울트라)와 VR80F01(플러스)의 AI 카메라·흡입력·직배수 모델명 규칙·최저가 차이 정리(2026-12-29 기준)
 - [로봇청소기 직배수 vs 물통형, 우리 집에 맞는 선택은?](https://damohq.com/posts/robot-vacuum-direct-water-vs-tank.html): 설치 조건·가격·유지관리 차이와 자가·전세·월세별 선택 기준 비교 (2026-12-29)
